@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Reforma Integral | Villa de Tezontepec, Hgo.</title>
+    <meta name="description" content="Gym Reforma Integral en Calle Reforma #16, Col. San Juan, Villa de Tezontepec, Hgo. Mensualidad $330, semana $150, visita $35. Pesas, Zumba, Step, entrenador personal y nutricionista.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0D0F12;
+            color: #F4F4F5;
+            -webkit-font-smoothing: antialiased;
+        }
+        .font-display {
+            font-family: 'Barlow Condensed', sans-serif;
+        }
+        .font-mono-tech {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .hero-overlay {
+            background:
+                linear-gradient(90deg, rgba(13, 15, 18, 0.94) 0%, rgba(13, 15, 18, 0.78) 52%, rgba(13, 15, 18, 0.42) 100%),
+                linear-gradient(180deg, rgba(13, 15, 18, 0.55) 0%, rgba(13, 15, 18, 0.15) 45%, rgba(13, 15, 18, 0.95) 100%);
+        }
+        @media (max-width: 768px) {
+            .hero-overlay {
+                background: linear-gradient(180deg, rgba(13, 15, 18, 0.72) 0%, rgba(13, 15, 18, 0.68) 45%, rgba(13, 15, 18, 0.96) 100%);
+            }
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden selection:bg-[#D62828] selection:text-white">
+
+    <!-- CONFIGURACIÓN CENTRALIZADA -->
+    <script>
+        const WHATSAPP_NUMBER = "5215619917397";
+        const DEFAULT_WA_MSG = "Hola Gym Reforma Integral, vi su página y quiero pedir informes.";
+    </script>
+
+    <!-- HEADER STICKY -->
+    <header class="sticky top-0 z-40 bg-[#0D0F12]/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+            <a href="#" class="flex items-center gap-3 shrink-0">
+                <img src="./IMG/logo.png" alt="Logo Gym Reforma Integral" class="h-10 w-auto object-contain">
+                <div class="hidden sm:block leading-none">
+                    <span class="font-display font-extrabold text-lg tracking-wide uppercase text-white block">Gym Reforma Integral</span>
+                    <span class="text-[11px] text-zinc-400 block mt-0.5">Reforma #16 · Villa de Tezontepec</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-300">
+                <a href="#tarifas" class="hover:text-white transition-colors">Tarifas</a>
+                <a href="#zumba" class="hover:text-white transition-colors">Zumba y Step</a>
+                <a href="#servicios" class="hover:text-white transition-colors">Instalaciones</a>
+                <a href="#ubicacion" class="hover:text-white transition-colors">Horarios y Mapa</a>
+            </nav>
+
+            <a href="#" data-wa="Hola Gym Reforma Integral, quiero informes para inscribirme." class="wa-link inline-flex items-center gap-2 bg-[#D62828] hover:bg-[#B91C1C] text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-md transition-colors">
+                <span>Pedir informes</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- 1. HERO FULL-BLEED CON FOTO REAL DEL GYM -->
+    <section class="relative min-h-[86svh] flex items-end md:items-center overflow-hidden border-b border-white/10">
+        <!-- Fotografía real del gimnasio -->
+        <img
+            src="./IMG/gym-interior.jpg"
+            alt="Área de pesas y poleas de Gym Reforma Integral en Villa de Tezontepec"
+            class="absolute inset-0 w-full h-full object-cover object-center scale-[1.01]"
+        >
+        <div class="absolute inset-0 hero-overlay"></div>
+
+        <div class="relative z-10 max-w-6xl mx-auto w-full px-4 sm:px-6 pt-28 pb-12 sm:py-20">
+            <div class="max-w-2xl space-y-6">
+                <!-- Estado en vivo + ubicación -->
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <span class="inline-flex items-center gap-2 bg-[#0D0F12]/80 border border-white/15 backdrop-blur-sm px-3 py-1.5 rounded text-xs font-mono-tech text-zinc-100">
+                        <span id="status-dot" class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                        <span id="status-text">ABIERTO · LUN–JUE 6:00 A 22:30</span>
+                    </span>
+                    <span class="inline-flex items-center bg-[#1D63DC] text-white px-3 py-1.5 rounded text-xs font-semibold tracking-wide uppercase">
+                        Gimnasio Mixto
+                    </span>
+                </div>
+
+                <!-- Titular principal con peso visual real -->
+                <h1 class="font-display font-black uppercase text-5xl sm:text-7xl lg:text-[82px] leading-[0.9] tracking-tight text-white">
+                    Entrena en serio en <span class="text-[#EF4444]">Tezontepec</span>.
+                </h1>
+
+                <p class="text-zinc-200 text-base sm:text-lg leading-relaxed max-w-xl">
+                    Pesas, poleas, clases de <strong>Zumba y Step</strong>, <strong>entrenador personal</strong> y <strong>nutricionista</strong> en Calle Reforma #16. Mensualidad en <strong>$330</strong> y visita en <strong>$35</strong>, sin contratos forzosos.
+                </p>
+
+                <!-- Acciones principales -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+                    <a href="#" data-wa="Hola Gym Reforma Integral, quiero inscribirme o pasar a conocer el gimnasio." class="wa-link inline-flex items-center justify-center bg-[#D62828] hover:bg-[#B91C1C] text-white font-bold text-base px-7 py-4 rounded-md transition-colors">
+                        Inscribirme por WhatsApp
+                    </a>
+                    <a href="#tarifas" class="inline-flex items-center justify-center bg-white/10 hover:bg-white/15 border border-white/25 backdrop-blur-sm text-white font-semibold text-base px-6 py-4 rounded-md transition-colors">
+                        Ver tarifas y horarios
+                    </a>
+                </div>
+
+                <!-- Dato rápido de precios abajo del hero -->
+                <div class="pt-5 border-t border-white/15 grid grid-cols-3 gap-4 max-w-md">
+                    <div>
+                        <p class="font-display font-extrabold text-3xl sm:text-4xl text-white tabular-nums leading-none">$330</p>
+                        <p class="text-xs text-zinc-300 mt-1">Mensualidad</p>
+                    </div>
+                    <div class="border-l border-white/15 pl-4">
+                        <p class="font-display font-extrabold text-3xl sm:text-4xl text-white tabular-nums leading-none">$35</p>
+                        <p class="text-xs text-zinc-300 mt-1">Visita del día</p>
+                    </div>
+                    <div class="border-l border-white/15 pl-4">
+                        <p class="font-display font-extrabold text-3xl sm:text-4xl text-[#60A5FA] tabular-nums leading-none">$25</p>
+                        <p class="text-xs text-zinc-300 mt-1">Zumba nocturno</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CINTA DE IDENTIDAD -->
+    <div class="bg-[#D62828] text-white py-3 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-1 font-display font-bold uppercase tracking-wider text-sm sm:text-base">
+            <span>Pesas y Peso Libre</span>
+            <span class="opacity-50">•</span>
+            <span>Zumba Matutino y Nocturno</span>
+            <span class="opacity-50">•</span>
+            <span>Clases de Step</span>
+            <span class="opacity-50">•</span>
+            <span>Entrenador Personal</span>
+            <span class="opacity-50">•</span>
+            <span>Nutricionista</span>
+        </div>
+    </div>
+
+    <!-- 2. TARIFAS (SECCIÓN CLARA DE ALTO CONTRASTE — ESTILO TABLERO REAL DE GYM) -->
+    <section id="tarifas" class="bg-[#F4F2EE] text-[#111317] py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b-2 border-[#111317]">
+                <div>
+                    <p class="font-mono-tech text-xs uppercase tracking-widest text-[#D62828] font-semibold">Tarifas directas</p>
+                    <h2 class="font-display font-black uppercase text-4xl sm:text-6xl leading-[0.95] mt-1">
+                        Precios claros.<br class="sm:hidden"> Sin contratos.
+                    </h2>
+                </div>
+                <p class="text-zinc-600 text-sm sm:text-base max-w-md">
+                    Pagas directo en recepción o apartas por WhatsApp. Acceso al área de pesas y aparatos en horario corrido de lunes a sábado.
+                </p>
+            </div>
+
+            <!-- Grid de tarifas con jerarquía asimétrica (Mensualidad protagonista) -->
+            <div class="mt-10 grid lg:grid-cols-12 gap-6 items-stretch">
+                <!-- Plan principal: Mensualidad -->
+                <div class="lg:col-span-6 bg-[#111317] text-white rounded-xl p-7 sm:p-9 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-[#D62828]"></div>
+                    <div>
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-mono-tech text-xs uppercase tracking-widest text-zinc-400">Plan completo</span>
+                            <span class="bg-[#1D63DC] text-white text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded">Mejor opción</span>
+                        </div>
+                        <h3 class="font-display font-black uppercase text-3xl sm:text-4xl mt-3">Mensualidad</h3>
+                        <div class="mt-4 flex items-baseline gap-2">
+                            <span class="font-display font-black text-6xl sm:text-7xl leading-none tabular-nums">$330</span>
+                            <span class="text-zinc-400 text-sm font-medium">MXN / mes</span>
+                        </div>
+                        <p class="text-zinc-300 text-sm sm:text-base mt-4 leading-relaxed">
+                            Entrena todos los días de lunes a sábado sin límite de tiempo. Ideal si ya vas en serio con tu rutina.
+                        </p>
+                        <div class="mt-6 pt-5 border-t border-white/10 grid sm:grid-cols-2 gap-2.5 text-sm text-zinc-200">
+                            <p>• Área completa de pesas y poleas</p>
+                            <p>• Horario corrido desde las 6:00 a.m.</p>
+                            <p>• Gimnasio mixto con sanitarios</p>
+                            <p>• Sin plazos forzosos ni anualidad</p>
+                        </div>
+                    </div>
+                    <a href="#" data-wa="Hola Gym Reforma Integral, me interesa la Mensualidad de $330." class="wa-link mt-8 w-full inline-flex items-center justify-center bg-[#D62828] hover:bg-[#B91C1C] text-white font-bold text-sm sm:text-base px-6 py-4 rounded-md transition-colors">
+                        Quiero la mensualidad ($330)
+                    </a>
+                </div>
+
+                <!-- Planes cortos: Semana y Visita -->
+                <div class="lg:col-span-6 flex flex-col gap-6">
+                    <div class="flex-1 bg-white border border-zinc-300 rounded-xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+                        <div class="space-y-1.5">
+                            <span class="font-mono-tech text-[11px] uppercase tracking-widest text-[#1D63DC] font-semibold">7 días corridos</span>
+                            <h3 class="font-display font-black uppercase text-3xl text-[#111317]">Semana</h3>
+                            <p class="text-sm text-zinc-600 max-w-xs">Acceso completo de lunes a sábado para entrenar a tu ritmo sin pagar el mes entero.</p>
+                        </div>
+                        <div class="sm:text-right flex sm:flex-col items-center sm:items-end justify-between gap-3 shrink-0">
+                            <div>
+                                <span class="font-display font-black text-5xl text-[#111317] tabular-nums leading-none">$150</span>
+                                <span class="block text-xs text-zinc-500 font-medium">MXN / semana</span>
+                            </div>
+                            <a href="#" data-wa="Hola Gym Reforma Integral, quiero informes del plan por Semana ($150)." class="wa-link inline-flex items-center justify-center bg-[#111317] hover:bg-zinc-800 text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-md transition-colors">
+                                Pedir informes
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flex-1 bg-white border border-zinc-300 rounded-xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+                        <div class="space-y-1.5">
+                            <span class="font-mono-tech text-[11px] uppercase tracking-widest text-zinc-500 font-semibold">Acceso por día</span>
+                            <h3 class="font-display font-black uppercase text-3xl text-[#111317]">Visita</h3>
+                            <p class="text-sm text-zinc-600 max-w-xs">Pasa a entrenar hoy mismo, conoce el equipo y prueba el ambiente sin compromiso.</p>
+                        </div>
+                        <div class="sm:text-right flex sm:flex-col items-center sm:items-end justify-between gap-3 shrink-0">
+                            <div>
+                                <span class="font-display font-black text-5xl text-[#111317] tabular-nums leading-none">$35</span>
+                                <span class="block text-xs text-zinc-500 font-medium">MXN / día</span>
+                            </div>
+                            <a href="#" data-wa="Hola Gym Reforma Integral, quiero pasar hoy a una visita ($35)." class="wa-link inline-flex items-center justify-center border border-[#111317] hover:bg-[#111317] hover:text-white text-[#111317] font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-md transition-colors">
+                                Pasar hoy
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gráfica real de afluencia (ayuda a llenar horas tranquilas 11 a.m. - 5 p.m.) -->
+            <div class="mt-8 bg-white border border-zinc-300 rounded-xl p-5 sm:p-6 grid md:grid-cols-12 gap-6 items-center">
+                <div class="md:col-span-6 space-y-1.5">
+                    <span class="font-mono-tech text-[11px] uppercase tracking-widest text-[#1D63DC] font-semibold">Tip para entrenar más rápido</span>
+                    <h3 class="font-display font-extrabold uppercase text-2xl text-[#111317]">Aparatos libres de 11:00 a.m. a 5:00 p.m.</h3>
+                    <p class="text-sm text-zinc-600">Si prefieres entrenar sin hacer fila en poleas o bancas, el mediodía y la tarde temprana son el horario más despejado del gimnasio.</p>
+                </div>
+                <div class="md:col-span-6">
+                    <div class="flex items-end justify-between gap-1.5 h-16 px-2">
+                        <!-- Barras basadas en la afluencia real de Google Maps -->
+                        <div class="flex-1 bg-zinc-300 rounded-t h-[45%]" title="6 a.m."></div>
+                        <div class="flex-1 bg-zinc-300 rounded-t h-[52%]" title="7 a.m."></div>
+                        <div class="flex-1 bg-zinc-300 rounded-t h-[42%]" title="8 a.m."></div>
+                        <div class="flex-1 bg-zinc-300 rounded-t h-[40%]" title="9 a.m."></div>
+                        <div class="flex-1 bg-zinc-300 rounded-t h-[28%]" title="10 a.m."></div>
+                        <div class="flex-1 bg-[#1D63DC] rounded-t h-[22%]" title="11 a.m. - Tranquilo"></div>
+                        <div class="flex-1 bg-[#1D63DC] rounded-t h-[14%]" title="12 p.m. - Muy tranquilo"></div>
+                        <div class="flex-1 bg-[#1D63DC] rounded-t h-[18%]" title="1 p.m. - Muy tranquilo"></div>
+                        <div class="flex-1 bg-[#1D63DC] rounded-t h-[26%]" title="2 p.m. - Tranquilo"></div>
+                        <div class="flex-1 bg-[#1D63DC] rounded-t h-[30%]" title="3 p.m. - Tranquilo"></div>
+                        <div class="flex-1 bg-[#1D63DC] rounded-t h-[35%]" title="4 p.m. - Tranquilo"></div>
+                        <div class="flex-1 bg-zinc-300 rounded-t h-[42%]" title="5 p.m."></div>
+                        <div class="flex-1 bg-zinc-400 rounded-t h-[65%]" title="6 p.m."></div>
+                        <div class="flex-1 bg-[#D62828] rounded-t h-[85%]" title="7 p.m."></div>
+                        <div class="flex-1 bg-[#D62828] rounded-t h-[95%]" title="8 p.m."></div>
+                        <div class="flex-1 bg-zinc-400 rounded-t h-[68%]" title="9 p.m."></div>
+                    </div>
+                    <div class="flex items-center justify-between font-mono-tech text-[10px] text-zinc-500 mt-2 px-1">
+                        <span>6 AM</span>
+                        <span class="text-[#1D63DC] font-semibold">11 AM – 5 PM (MÁS LIBRE)</span>
+                        <span>9 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. CLASES DE ZUMBA Y STEP (OSCURO CON ACENTOS AZUL/ROJO DE MARCA) -->
+    <section id="zumba" class="bg-[#0D0F12] text-white py-16 sm:py-24 border-y border-white/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-white/15">
+                <div>
+                    <p class="font-mono-tech text-xs uppercase tracking-widest text-[#60A5FA] font-semibold">Cardio en grupo</p>
+                    <h2 class="font-display font-black uppercase text-4xl sm:text-6xl leading-[0.95] mt-1">Clases de Zumba y Step</h2>
+                </div>
+                <p class="text-zinc-400 text-sm sm:text-base max-w-md">
+                    Dos turnos de Zumba entre semana y sesiones de Step dentro de las mismas instalaciones.
+                </p>
+            </div>
+
+            <div class="mt-10 grid md:grid-cols-2 gap-6">
+                <!-- Zumba Matutino -->
+                <div class="bg-[#15181E] border border-white/10 rounded-xl overflow-hidden flex flex-col justify-between">
+                    <div class="h-1.5 bg-[#1D63DC]"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="font-mono-tech text-xs uppercase tracking-wider text-[#60A5FA] font-semibold">Turno Matutino</span>
+                                <span class="text-xs text-zinc-400 border border-white/15 px-2.5 py-0.5 rounded">Instructora certificada</span>
+                            </div>
+
+                            <div class="flex items-baseline justify-between gap-4">
+                                <h3 class="font-display font-black uppercase text-3xl sm:text-4xl text-white">China G.C.</h3>
+                                <span class="font-display font-black text-3xl sm:text-4xl text-[#60A5FA] tabular-nums">9:00 AM</span>
+                            </div>
+
+                            <p class="text-sm text-zinc-300 leading-relaxed">
+                                Clases de <strong>Lunes a Viernes</strong> por la mañana. Ideal para arrancar el día con cardio constante en grupo.
+                            </p>
+                        </div>
+
+                        <div class="pt-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div>
+                                <p class="text-xs text-zinc-400">Costos y paquetes</p>
+                                <p class="text-sm font-semibold text-white">Pregunta promo del mes</p>
+                            </div>
+                            <a href="#" data-wa="Hola Gym Reforma Integral, quiero preguntar el costo y promoción de Zumba Matutino (9:00 a.m. con China G.C.)." class="wa-link inline-flex items-center justify-center bg-[#1D63DC] hover:bg-[#1E40AF] text-white font-bold text-sm px-5 py-3 rounded-md transition-colors">
+                                Preguntar por WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Zumba Nocturno -->
+                <div class="bg-[#15181E] border border-white/10 rounded-xl overflow-hidden flex flex-col justify-between">
+                    <div class="h-1.5 bg-[#D62828]"></div>
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="font-mono-tech text-xs uppercase tracking-wider text-[#F87171] font-semibold">Turno Nocturno</span>
+                                <span class="font-mono-tech text-xs font-bold bg-[#D62828] text-white px-2.5 py-0.5 rounded">$25 / CLASE</span>
+                            </div>
+
+                            <div class="flex items-baseline justify-between gap-4">
+                                <h3 class="font-display font-black uppercase text-3xl sm:text-4xl text-white">Odin Dancer</h3>
+                                <span class="font-display font-black text-3xl sm:text-4xl text-[#F87171] tabular-nums">8:00 PM</span>
+                            </div>
+
+                            <p class="text-sm text-zinc-300 leading-relaxed">
+                                Clases de <strong>Lunes a Jueves</strong> por la noche. Pagas solo $25 por sesión, perfecto para llegar saliendo del trabajo.
+                            </p>
+                        </div>
+
+                        <div class="pt-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div>
+                                <p class="text-xs text-zinc-400">Pago por clase</p>
+                                <p class="text-sm font-semibold text-white">$25 MXN — sin inscripción</p>
+                            </div>
+                            <a href="#" data-wa="Hola Gym Reforma Integral, quiero apartar lugar para Zumba Nocturno ($25 a las 8:00 p.m. con Odin Dancer)." class="wa-link inline-flex items-center justify-center bg-[#D62828] hover:bg-[#B91C1C] text-white font-bold text-sm px-5 py-3 rounded-md transition-colors">
+                                Apartar lugar ($25)
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mención limpia de Step -->
+            <div class="mt-6 bg-[#15181E] border border-white/10 rounded-xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <span class="font-mono-tech text-[11px] uppercase tracking-widest text-zinc-400">También disponible</span>
+                    <h3 class="font-display font-bold uppercase text-2xl text-white mt-0.5">Clases de Step</h3>
+                    <p class="text-sm text-zinc-400">Trabajo cardiovascular, pierna y coordinación en grupo. Pregunta por horarios vigentes.</p>
+                </div>
+                <a href="#" data-wa="Hola Gym Reforma Integral, ¿qué días y horarios tienen para clases de Step?" class="wa-link shrink-0 inline-flex items-center justify-center border border-white/25 hover:bg-white hover:text-[#0D0F12] text-white font-semibold text-sm px-5 py-2.5 rounded-md transition-colors">
+                    Ver horarios de Step
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INSTALACIONES Y SERVICIOS EXTRA (SECCIÓN CLARA CON FOTO REAL + DIFERENCIADORES) -->
+    <section id="servicios" class="bg-[#F4F2EE] text-[#111317] py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Fotografía real enmarcada enfocando la lona y el equipo -->
+                <div class="lg:col-span-5">
+                    <div class="bg-[#111317] p-2.5 rounded-xl">
+                        <div class="overflow-hidden rounded-lg aspect-[4/5] relative">
+                            <img
+                                src="./IMG/gym-interior.jpg"
+                                alt="Instalaciones, mancuernas y poleas en Gym Reforma Integral"
+                                class="w-full h-full object-cover object-top"
+                            >
+                        </div>
+                        <div class="pt-3 px-2 pb-1 flex items-center justify-between text-xs text-zinc-300">
+                            <span class="font-semibold text-white">Piso principal · Reforma #16</span>
+                            <span class="font-mono-tech text-zinc-400">San Juan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Servicios y diferenciadores reales -->
+                <div class="lg:col-span-7 space-y-8">
+                    <div>
+                        <p class="font-mono-tech text-xs uppercase tracking-widest text-[#D62828] font-semibold">Entrenamiento integral</p>
+                        <h2 class="font-display font-black uppercase text-4xl sm:text-5xl leading-[0.95] mt-1">
+                            Más que solo aparatos: acompaña tu rutina con guía real.
+                        </h2>
+                    </div>
+
+                    <div class="divide-y divide-zinc-300 border-y border-zinc-300">
+                        <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div>
+                                <h3 class="font-display font-extrabold uppercase text-2xl text-[#111317]">Entrenamiento Personal</h3>
+                                <p class="text-sm text-zinc-600 mt-0.5">Si estás empezando o buscas un objetivo concreto, entrena con rutina y seguimiento individual en piso.</p>
+                            </div>
+                            <a href="#" data-wa="Hola Gym Reforma Integral, quiero informes sobre el servicio de Entrenamiento Personal." class="wa-link shrink-0 text-xs font-bold uppercase tracking-wider text-[#D62828] hover:underline">
+                                Cotizar
+                            </a>
+                        </div>
+
+                        <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div>
+                                <h3 class="font-display font-extrabold uppercase text-2xl text-[#111317]">Nutricionista</h3>
+                                <p class="text-sm text-zinc-600 mt-0.5">Asesoramiento nutricional para complementar tu entrenamiento y ver cambios reales en fuerza o peso.</p>
+                            </div>
+                            <a href="#" data-wa="Hola Gym Reforma Integral, me interesa información sobre el Nutricionista / asesoría nutricional." class="wa-link shrink-0 text-xs font-bold uppercase tracking-wider text-[#1D63DC] hover:underline">
+                                Agendar
+                            </a>
+                        </div>
+
+                        <div class="py-5">
+                            <h3 class="font-display font-extrabold uppercase text-2xl text-[#111317]">Área de Pesas y Gimnasio Mixto</h3>
+                            <p class="text-sm text-zinc-600 mt-0.5">Mancuernas, barras, poleas cruzadas y aparatos de uso rudo en un espacio ordenado con sanitarios disponibles.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. HORARIOS Y UBICACIÓN -->
+    <section id="ubicacion" class="bg-[#0D0F12] text-white py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Columna de horarios y contacto -->
+                <div class="lg:col-span-5 bg-[#15181E] border border-white/10 rounded-xl p-6 sm:p-8 flex flex-col justify-between gap-8">
+                    <div class="space-y-6">
+                        <div>
+                            <p class="font-mono-tech text-xs uppercase tracking-widest text-[#60A5FA] font-semibold">Visítanos</p>
+                            <h2 class="font-display font-black uppercase text-4xl mt-1">Horarios y Ubicación</h2>
+                        </div>
+
+                        <!-- Lista de horarios con resaltado automático del día actual -->
+                        <div class="space-y-2 text-sm font-mono-tech">
+                            <div data-days="1,2,3,4" class="schedule-row flex items-center justify-between px-3 py-2.5 rounded bg-white/[0.03] border border-transparent">
+                                <span class="text-zinc-300">Lun – Jue</span>
+                                <span class="text-white font-semibold tabular-nums">6:00 a.m. – 10:30 p.m.</span>
+                            </div>
+                            <div data-days="5" class="schedule-row flex items-center justify-between px-3 py-2.5 rounded bg-white/[0.03] border border-transparent">
+                                <span class="text-zinc-300">Viernes</span>
+                                <span class="text-white font-semibold tabular-nums">6:00 a.m. – 10:00 p.m.</span>
+                            </div>
+                            <div data-days="6" class="schedule-row flex items-center justify-between px-3 py-2.5 rounded bg-white/[0.03] border border-transparent">
+                                <span class="text-zinc-300">Sábado</span>
+                                <span class="text-white font-semibold tabular-nums">8:00 a.m. – 2:00 p.m.</span>
+                            </div>
+                            <div data-days="0" class="schedule-row flex items-center justify-between px-3 py-2.5 rounded bg-white/[0.03] border border-transparent">
+                                <span class="text-zinc-400">Domingo</span>
+                                <span class="text-[#F87171] font-semibold">Cerrado</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3 pt-2 text-sm text-zinc-300">
+                            <p>
+                                <strong class="text-white block text-xs uppercase tracking-wider font-mono-tech text-zinc-400 mb-0.5">Dirección</strong>
+                                Calle Reforma #16, Col. San Juan, 43880 Villa de Tezontepec, Hgo.
+                            </p>
+                            <p>
+                                <strong class="text-white block text-xs uppercase tracking-wider font-mono-tech text-zinc-400 mb-0.5">Teléfonos</strong>
+                                <a href="tel:5619917397" class="text-white hover:underline font-mono-tech">56 1991 7397</a>
+                                <span class="text-zinc-500 mx-2">·</span>
+                                <a href="tel:7712186017" class="text-zinc-300 hover:text-white hover:underline font-mono-tech">771 218 6017</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <a href="https://maps.app.goo.gl/7mnnbekkrdM7mgz26" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold text-sm px-4 py-3 rounded-md transition-colors">
+                            Cómo llegar
+                        </a>
+                        <a href="#" data-wa="Hola Gym Reforma Integral, quiero pedir informes." class="wa-link inline-flex items-center justify-center bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm px-4 py-3 rounded-md transition-colors">
+                            WhatsApp directo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mapa embebido -->
+                <div class="lg:col-span-7 rounded-xl overflow-hidden border border-white/10 min-h-[340px] bg-zinc-900">
+                    <iframe
+                        title="Mapa de Gym Reforma Integral, Reforma #16, Villa de Tezontepec"
+                        src="https://www.google.com/maps?q=Gym+Reforma+Integral,+Reforma+16,+Villa+de+Tezontepec,+Hidalgo&output=embed"
+                        class="w-full h-full min-h-[360px] border-0 block"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#090A0D] border-t border-white/10 pt-8 pb-24 md:pb-8 text-xs text-zinc-400">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <img src="./IMG/logo.png" alt="Gym Reforma Integral" class="h-8 w-auto object-contain">
+                <span class="font-semibold text-zinc-200">Gym Reforma Integral · Villa de Tezontepec, Hgo.</span>
+            </div>
+            <span>Calle Reforma #16, San Juan · Tel. 56 1991 7397</span>
+        </div>
+    </footer>
+
+    <!-- BARRA INFERIOR MÓVIL (SOLO CELULAR, CÓMODA PARA EL PULGAR) -->
+    <nav aria-label="Accesos rápidos móvil" class="md:hidden fixed bottom-3 left-3 right-3 z-50 bg-[#111317]/90 backdrop-blur-md border border-white/15 rounded-xl p-2 flex items-center justify-between gap-2 shadow-2xl">
+        <a href="#tarifas" class="flex-1 text-center text-xs font-semibold text-zinc-300 py-2">Tarifas</a>
+        <a href="#zumba" class="flex-1 text-center text-xs font-semibold text-zinc-300 py-2">Zumba</a>
+        <a href="#ubicacion" class="flex-1 text-center text-xs font-semibold text-zinc-300 py-2">Mapa</a>
+        <a href="#" data-wa="Hola Gym Reforma Integral, quiero informes para inscribirme." class="wa-link bg-[#D62828] text-white text-xs font-bold px-4 py-2.5 rounded-lg shrink-0">
+            Inscribirme
+        </a>
+    </nav>
+
+    <script>
+        // Enlaces centralizados de WhatsApp
+        document.querySelectorAll('.wa-link').forEach(link => {
+            const msg = link.getAttribute('data-wa') || DEFAULT_WA_MSG;
+            link.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+        });
+
+        // Indicador en vivo de abierto/cerrado + resaltado del día actual en horarios
+        (function updateScheduleUI() {
+            const now = new Date();
+            const day = now.getDay(); // 0 = Dom, 1-4 = Lun-Jue, 5 = Vie, 6 = Sáb
+            const minutes = now.getHours() * 60 + now.getMinutes();
+
+            let isOpen = false;
+            let text = "";
+
+            if (day >= 1 && day <= 4) {
+                isOpen = minutes >= 6 * 60 && minutes < 22 * 60 + 30;
+                text = isOpen ? "ABIERTO AHORA · CIERRA 10:30 PM" : "CERRADO · LUN–JUE 6:00 AM – 10:30 PM";
+            } else if (day === 5) {
+                isOpen = minutes >= 6 * 60 && minutes < 22 * 60;
+                text = isOpen ? "ABIERTO AHORA · CIERRA 10:00 PM" : "CERRADO · VIE 6:00 AM – 10:00 PM";
+            } else if (day === 6) {
+                isOpen = minutes >= 8 * 60 && minutes < 14 * 60;
+                text = isOpen ? "ABIERTO AHORA · CIERRA 2:00 PM" : "CERRADO · SÁB 8:00 AM – 2:00 PM";
+            } else {
+                isOpen = false;
+                text = "DOMINGO CERRADO · ABRIMOS LUNES 6:00 AM";
+            }
+
+            const dot = document.getElementById("status-dot");
+            const label = document.getElementById("status-text");
+            if (dot && label) {
+                dot.className = `w-2 h-2 rounded-full ${isOpen ? "bg-emerald-400" : "bg-red-500"}`;
+                label.textContent = text;
+            }
+
+            document.querySelectorAll('.schedule-row').forEach(row => {
+                const days = row.getAttribute('data-days').split(',').map(Number);
+                if (days.includes(day)) {
+                    row.classList.remove('bg-white/[0.03]', 'border-transparent');
+                    row.classList.add('bg-[#1D63DC]/20', 'border-[#1D63DC]/60');
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
